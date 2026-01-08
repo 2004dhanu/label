@@ -1,0 +1,32 @@
+# Flutter
+.dart_tool/
+.buildlog/
+.packages
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+macos/Pods/
+
+# Web
+web/build/
+
+# Linux / Windows
+linux/build/
+windows/build/
+
+# Environment & archives
+.env
+*.zip
+
+# IDE
+.idea/
+.vscode/
